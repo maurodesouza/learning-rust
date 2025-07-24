@@ -10,10 +10,15 @@ mod class3;
 #[path = "classes/4-compound-types.rs"]
 mod class4;
 
-fn main() {
-    // class1::exec();
-    // class2::exec();
-    // class3::exec();
+const CURRENT_CLASS: u8 = 4;
 
-    class4::exec();
+fn main() {
+
+    match CURRENT_CLASS {
+        1 => class1::exec(),
+        2 => class2::exec(),
+        3 => class3::exec(),
+        4 => class4::exec(),
+        _ => println!("Hi!")
+    }
 }
