@@ -1,3 +1,6 @@
+#[path = "classes/1-variables-and-mutability.rs"]
+mod class1;
+
 fn main() {
-    println!("Hello World!")
+    class1::exec();
 }
