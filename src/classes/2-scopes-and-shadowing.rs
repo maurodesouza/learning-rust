@@ -16,10 +16,10 @@ pub fn exec() {
     println!("The value of foo now is: {foo}");
 
 
-    let mut baa = 5;
+    // let mut baa = 5;
     // baa = ""; // This will throw an error
     // let baa = "baa"; // This won't throw an error
-    println!("The value of baa is: {baa}");
+    // println!("The value of baa is: {baa}");
 
     let my_value = {
         2 * 2
