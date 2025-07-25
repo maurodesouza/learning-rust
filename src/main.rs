@@ -13,7 +13,10 @@ mod class4;
 #[path = "classes/5-functions.rs"]
 mod class5;
 
-const CURRENT_CLASS: u8 = 5;
+#[path = "classes/6-flow-control.rs"]
+mod class6;
+
+const CURRENT_CLASS: u8 = 6;
 
 fn main() {
 
@@ -23,6 +26,7 @@ fn main() {
         3 => class3::exec(),
         4 => class4::exec(),
         5 => class5::exec(),
+        6 => class6::exec(),
         _ => println!("Hi!")
     }
 }
