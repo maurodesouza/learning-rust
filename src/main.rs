@@ -1,3 +1,5 @@
+mod exercises;
+
 #[path = "classes/1-variables-and-mutability.rs"]
 mod class1;
 
@@ -16,7 +18,7 @@ mod class5;
 #[path = "classes/6-flow-control.rs"]
 mod class6;
 
-const CURRENT_CLASS: u8 = 6;
+const CURRENT_CLASS: u8 = 0;
 
 fn main() {
 
@@ -27,6 +29,6 @@ fn main() {
         4 => class4::exec(),
         5 => class5::exec(),
         6 => class6::exec(),
-        _ => println!("Hi!")
+        _ => exercises::index::exec(),
     }
 }
