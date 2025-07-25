@@ -10,7 +10,10 @@ mod class3;
 #[path = "classes/4-compound-types.rs"]
 mod class4;
 
-const CURRENT_CLASS: u8 = 4;
+#[path = "classes/5-functions.rs"]
+mod class5;
+
+const CURRENT_CLASS: u8 = 5;
 
 fn main() {
 
@@ -19,6 +22,7 @@ fn main() {
         2 => class2::exec(),
         3 => class3::exec(),
         4 => class4::exec(),
+        5 => class5::exec(),
         _ => println!("Hi!")
     }
 }
