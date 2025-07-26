@@ -21,7 +21,10 @@ mod class6;
 #[path = "classes/7-copy-and-move.rs"]
 mod class7;
 
-const CURRENT_CLASS: u8 = 7;
+#[path = "classes/8-ref-and-borrowing.rs"]
+mod class8;
+
+const CURRENT_CLASS: u8 = 8;
 
 fn main() {
 
@@ -33,6 +36,7 @@ fn main() {
         5 => class5::exec(),
         6 => class6::exec(),
         7 => class7::exec(),
+        8 => class8::exec(),
         _ => exercises::index::exec(),
     }
 }
