@@ -18,7 +18,10 @@ mod class5;
 #[path = "classes/6-flow-control.rs"]
 mod class6;
 
-const CURRENT_CLASS: u8 = 0;
+#[path = "classes/7-copy-and-move.rs"]
+mod class7;
+
+const CURRENT_CLASS: u8 = 7;
 
 fn main() {
 
@@ -29,6 +32,7 @@ fn main() {
         4 => class4::exec(),
         5 => class5::exec(),
         6 => class6::exec(),
+        7 => class7::exec(),
         _ => exercises::index::exec(),
     }
 }
