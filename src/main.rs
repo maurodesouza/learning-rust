@@ -24,7 +24,10 @@ mod class7;
 #[path = "classes/8-ref-and-borrowing.rs"]
 mod class8;
 
-const CURRENT_CLASS: u8 = 8;
+#[path = "classes/9-slice.rs"]
+mod class9;
+
+const CURRENT_CLASS: u8 = 9;
 
 fn main() {
 
@@ -37,6 +40,7 @@ fn main() {
         6 => class6::exec(),
         7 => class7::exec(),
         8 => class8::exec(),
+        9 => class9::exec(),
         _ => exercises::index::exec(),
     }
 }
