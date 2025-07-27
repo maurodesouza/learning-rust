@@ -27,7 +27,7 @@ mod class8;
 #[path = "classes/9-slice.rs"]
 mod class9;
 
-const CURRENT_CLASS: u8 = 9;
+const CURRENT_CLASS: u8 = 0;
 
 fn main() {
 
