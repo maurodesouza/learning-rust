@@ -27,7 +27,10 @@ mod class8;
 #[path = "classes/9-slice.rs"]
 mod class9;
 
-const CURRENT_CLASS: u8 = 0;
+#[path = "classes/10-structs.rs"]
+mod class10;
+
+const CURRENT_CLASS: u8 = 10;
 
 fn main() {
 
@@ -41,6 +44,7 @@ fn main() {
         7 => class7::exec(),
         8 => class8::exec(),
         9 => class9::exec(),
+        10 => class10::exec(),
         _ => exercises::index::exec(),
     }
 }
