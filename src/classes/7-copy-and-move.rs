@@ -21,7 +21,7 @@ pub fn exec() {
         * Structs: if all their fields are Copy, and must declare #[derive(Copy, Clone)]
         * Enums: only if all variants' data are Copy, and #[derive(Copy, Clone)] is required
     */
-    
+
     let x = 10;
     let y = x;
 

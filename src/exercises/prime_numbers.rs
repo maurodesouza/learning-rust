@@ -133,7 +133,7 @@ fn sieve_eratosthenes_odd_only(value: i32) {
 
     for index in 0..=(size - 3) {
         if !prime_numbers[index] { continue; }
-        
+
         let number = 2 * index + 3;
         let mut next: usize = (number * number - 3) / 2;
 

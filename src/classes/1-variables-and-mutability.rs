@@ -28,7 +28,7 @@ pub fn exec() {
 
     const MY_CONSTANT: i32 = 1;
     println!("My constant value is: {MY_CONSTANT}");
-    
+
     {
         const MY_CONSTANT: i32 = 2;
         println!("My constant value in another scope is: {MY_CONSTANT}");

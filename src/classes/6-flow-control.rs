@@ -89,7 +89,7 @@ pub fn exec() {
 
     let mut number = 1;
     let mut amount = 0;
-    
+
     let result = 'loop_label: loop {
         let mut multiplier = 1;
 

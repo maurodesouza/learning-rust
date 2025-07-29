@@ -15,7 +15,6 @@ pub fn exec() {
     let foo = "string";
     println!("The value of foo now is: {foo}");
 
-
     // let mut baa = 5;
     // baa = ""; // This will throw an error
     // let baa = "baa"; // This won't throw an error

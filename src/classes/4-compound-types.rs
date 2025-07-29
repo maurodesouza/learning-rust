@@ -17,10 +17,10 @@ pub fn exec() {
 
     let arr = [1, 2, 3, 4, 5];
     println!("My array is: {:?}", arr);
-    
+
     let arr = [5; 5];
     println!("My array is: {:?}", arr);
-    
+
     let arr = [1, 2, 3, 4, 5];
     println!("The value in the index 3 is: {}", arr[3]);
 }

@@ -46,7 +46,6 @@ mod class14;
 const CURRENT_CLASS: u8 = 14;
 
 fn main() {
-
     match CURRENT_CLASS {
         1 => class1::exec(),
         2 => class2::exec(),

@@ -145,15 +145,15 @@ pub fn exec() {
     // As
 
     let my_option = Some(String::from("John Joe"));
-    
+
     if let Some(v) = my_option.as_ref() {
         println!("{}", v);
     }
 
     let mut my_option = Some(String::from("John Joe"));
-    
+
     if let Some(v) = my_option.as_mut() {
-        v.clear(); 
+        v.clear();
     }
 
     assert_eq!(my_option, Some("".to_string()));
@@ -163,7 +163,3 @@ pub fn exec() {
     assert_eq!(my_option.as_slice(), &["opa"]);
     assert_eq!(my_option.as_mut_slice(), &["opa"]);
 }
-
-
-
-

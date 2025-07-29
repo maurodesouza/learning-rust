@@ -70,7 +70,6 @@ pub fn exec() {
     let event = Event::Update { entity: String::from("person"), field: Fields::AGE, value: Value::Number(12) };
     event.send();
 
-    
     let event = Event::Update { entity: String::from("person"), field: Fields::NICKNAME, value: Value::Text(String::from("johnjoe")) };
     event.send();
 
@@ -79,5 +78,4 @@ pub fn exec() {
 
     let event = Event::Delete (String::from("person"), 123);
     event.send();
-}   
-
+}

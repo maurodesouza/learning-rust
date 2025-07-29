@@ -100,8 +100,6 @@ pub fn exec() {
 
     println!("The value of empty is: {:?}", empty);
 
-
-
     let mut person1 = Person {
         ..Default::default()
     };
