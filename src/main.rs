@@ -39,7 +39,11 @@ mod class12;
 
 #[path = "classes/13-option.rs"]
 mod class13;
-const CURRENT_CLASS: u8 = 13;
+
+#[path = "classes/14-if-let.rs"]
+mod class14;
+
+const CURRENT_CLASS: u8 = 14;
 
 fn main() {
 
@@ -57,6 +61,7 @@ fn main() {
         11 => class11::exec(),
         12 => class12::exec(),
         13 => class13::exec(),
+        14 => class14::exec(),
         _ => exercises::index::exec(),
     }
 }
