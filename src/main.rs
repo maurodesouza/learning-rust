@@ -1,4 +1,5 @@
 mod exercises;
+mod modules;
 
 #[path = "classes/1-variables-and-mutability.rs"]
 mod class1;
@@ -43,7 +44,10 @@ mod class13;
 #[path = "classes/14-if-let.rs"]
 mod class14;
 
-const CURRENT_CLASS: u8 = 14;
+#[path = "classes/15-modules.rs"]
+mod class15;
+
+const CURRENT_CLASS: u8 = 15;
 
 fn main() {
     match CURRENT_CLASS {
@@ -61,6 +65,7 @@ fn main() {
         12 => class12::exec(),
         13 => class13::exec(),
         14 => class14::exec(),
+        15 => class15::exec(),
         _ => exercises::index::exec(),
     }
 }
