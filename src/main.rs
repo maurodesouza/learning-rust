@@ -47,7 +47,10 @@ mod class14;
 #[path = "classes/15-modules.rs"]
 mod class15;
 
-const CURRENT_CLASS: u8 = 15;
+#[path = "classes/16-vectors.rs"]
+mod class16;
+
+const CURRENT_CLASS: u8 = 16;
 
 fn main() {
     match CURRENT_CLASS {
@@ -66,6 +69,7 @@ fn main() {
         13 => class13::exec(),
         14 => class14::exec(),
         15 => class15::exec(),
+        16 => class16::exec(),
         _ => exercises::index::exec(),
     }
 }
