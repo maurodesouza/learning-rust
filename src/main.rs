@@ -53,7 +53,7 @@ mod class16;
 #[path = "classes/17-hash-map.rs"]
 mod class17;
 
-const CURRENT_CLASS: u8 = 17;
+const CURRENT_CLASS: u8 = 0;
 
 fn main() {
     match CURRENT_CLASS {
