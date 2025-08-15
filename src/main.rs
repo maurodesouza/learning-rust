@@ -53,7 +53,10 @@ mod class16;
 #[path = "classes/17-hash-map.rs"]
 mod class17;
 
-const CURRENT_CLASS: u8 = 0;
+#[path = "classes/18-generics.rs"]
+mod class18;
+
+const CURRENT_CLASS: u8 = 18;
 
 fn main() {
     match CURRENT_CLASS {
@@ -74,6 +77,7 @@ fn main() {
         15 => class15::exec(),
         16 => class16::exec(),
         17 => class17::exec(),
+        18 => class18::exec(),
         _ => exercises::index::exec(),
     }
 }
