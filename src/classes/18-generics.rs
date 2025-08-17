@@ -51,7 +51,7 @@ fn exec_function_with_generics() {
 
 
     let var = return_cloneable();
-    var.clone();
+    let _ = var.clone();
 }
 
 // ===================================================================================
