@@ -59,7 +59,10 @@ mod class18;
 #[path = "classes/19-traits.rs"]
 mod class19;
 
-const CURRENT_CLASS: u8 = 19;
+#[path = "classes/20-lifetime.rs"]
+mod class20;
+
+const CURRENT_CLASS: u8 = 20;
 
 fn main() {
     match CURRENT_CLASS {
@@ -82,6 +85,7 @@ fn main() {
         17 => class17::exec(),
         18 => class18::exec(),
         19 => class19::exec(),
+        20 => class20::exec(),
         _ => exercises::index::exec(),
     }
 }
