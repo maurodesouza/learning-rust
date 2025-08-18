@@ -2,7 +2,7 @@ mod exercises;
 mod modules;
 mod classes;
 
-const CURRENT_CLASS: u8 = 21;
+const CURRENT_CLASS: u8 = 22;
 
 fn main() {
     match CURRENT_CLASS {
@@ -28,6 +28,7 @@ fn main() {
         20 => classes::basic::class20::exec(),
 
         21 => classes::smart_pointers::pointer_box::exec(),
+        22 => classes::smart_pointers::pointer_rc::exec(),
         _ => exercises::index::exec(),
     }
 }
