@@ -31,7 +31,9 @@ fn main() {
         22 => classes::smart_pointers::pointer_rc::exec(),
         23 => classes::smart_pointers::pointer_ref_cell::exec(),
         24 => classes::smart_pointers::pointer_arc::exec(),
+
         25 => classes::closures::defining_closure::exec(),
+        26 => classes::closures::immutable_reference::exec(),
 
         _ => exercises::index::exec(),
     }
