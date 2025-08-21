@@ -34,6 +34,7 @@ fn main() {
 
         25 => classes::closures::defining_closure::exec(),
         26 => classes::closures::immutable_reference::exec(),
+        27 => classes::closures::mutable_reference::exec(),
 
         _ => exercises::index::exec(),
     }
