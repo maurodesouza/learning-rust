@@ -2,7 +2,7 @@ mod exercises;
 mod modules;
 mod classes;
 
-const CURRENT_CLASS: u8 = 24;
+const CURRENT_CLASS: u8 = 28;
 
 fn main() {
     match CURRENT_CLASS {
@@ -35,6 +35,7 @@ fn main() {
         25 => classes::closures::defining_closure::exec(),
         26 => classes::closures::immutable_reference::exec(),
         27 => classes::closures::mutable_reference::exec(),
+        28 => classes::closures::move_ownership::exec(),
 
         _ => exercises::index::exec(),
     }
