@@ -2,7 +2,7 @@ mod exercises;
 mod modules;
 mod classes;
 
-const CURRENT_CLASS: u8 = 31;
+const CURRENT_CLASS: u8 = 32;
 
 fn main() {
     match CURRENT_CLASS {
@@ -40,6 +40,7 @@ fn main() {
         29 => classes::threads::creating_threads::exec(),
         30 => classes::threads::finishing_threads::exec(),
         31 => classes::threads::passing_data_to_threads::exec(),
+        32 => classes::threads::channels::exec(),
 
         _ => exercises::index::exec(),
     }

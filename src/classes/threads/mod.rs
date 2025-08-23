@@ -7,3 +7,7 @@ pub mod finishing_threads;
 #[path = "passing-data-to-threads.rs"]
 pub mod passing_data_to_threads;
 
+#[path = "channels.rs"]
+pub mod channels;
+
+
