@@ -10,4 +10,5 @@ pub mod passing_data_to_threads;
 #[path = "channels.rs"]
 pub mod channels;
 
-
+#[path = "mutex.rs"]
+pub mod mutex;
