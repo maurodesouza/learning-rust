@@ -12,3 +12,7 @@ pub mod channels;
 
 #[path = "mutex.rs"]
 pub mod mutex;
+
+#[path = "arc-with-mutex.rs"]
+pub mod arc_with_mutex;
+
