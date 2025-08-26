@@ -22,4 +22,7 @@ pub mod barrier;
 #[path = "rw_lock.rs"]
 pub mod rw_lock;
 
+#[path = "condvar.rs"]
+pub mod condvar;
+
 
